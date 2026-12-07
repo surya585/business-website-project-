@@ -446,3 +446,12 @@ html[data-theme="light"] .footer-bottom{border-color:var(--line)}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+@media(max-width:440px){
+  .brand-section{padding:42px 0 48px}
+  .brand-section .section-head{margin-bottom:16px}
+  .brand-viewport{padding:2px 0 10px}
+  .brand-loop{animation-duration:56s}
+  .brand-list{gap:12px;padding-right:6px}
+  .brand-card{width:145px;flex-basis:145px;height:96px}
+  .brand-logo-box{height:56px;padding:3px 6px}
+}
