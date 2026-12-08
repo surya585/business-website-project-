@@ -172,7 +172,7 @@ photoStyle=src?' style="--product-bg:'+h(bg||"#f4f4f4")+'"':"";
 image='<span class="product-type-image-slot" data-product-type-image="'+index+'"'+photoStyle+' aria-hidden="true">'+photo+'</span>';
 }
 var brandCount=page==="home"?"":'<small>'+type.brands.length+(type.brands.length===1?' brand':' brands')+'</small>';
-return'<button class="product-type-card" type="button" data-product-type="'+index+'" data-searchable="'+h([type.title].concat(type.brands).join(" ").toLowerCase())+'" aria-controls="product-type-results" aria-pressed="false">'+image+'<span><strong>'+h(type.title)+'</strong>'+brandCount+'</span><span class="product-type-arrow" aria-hidden="true">→</span></button>';
+return'<button class="product-type-card" type="button" data-product-type="'+index+'" data-searchable="'+h([type.title].concat(type.brands).join(" ").toLowerCase())+'" aria-controls="product-type-results" aria-pressed="false">'+image+'<span class="product-type-label"><span class="product-type-title"><strong>'+h(type.title)+'</strong>'+brandCount+'</span><span class="product-type-arrow" aria-hidden="true">→</span></span></button>';
 }
 function productTypeStrip(){var list=showroomProductTypes.map(productTypeCard).join("");return'<div class="product-type-strip" id="product-type-grid" role="group" aria-label="Browse product types"><div class="product-type-list">'+list+'</div></div>'}
 var brandSpecificationMap={
