@@ -538,3 +538,10 @@ html[data-theme="light"] .footer-bottom{border-color:var(--line)}
 @media(max-width:700px){
   .all-products-grid{grid-auto-rows:auto;align-items:stretch}
 }
+
+
+.add-to-cart-controls.has-wattage .cart-wattage-field{grid-column:1/-1;grid-row:1}
+.add-to-cart-controls.has-wattage .cart-quantity-field:not(.cart-wattage-field){grid-column:1;grid-row:2}
+.add-to-cart-controls.has-wattage .add-to-cart-button{grid-column:2;grid-row:2}
+.all-products-grid .add-to-cart-controls.has-wattage{grid-template-columns:minmax(0,60px) minmax(0,1fr)}
+.cart-line-wattage{display:block;color:var(--muted);font-size:.75rem}

@@ -337,6 +337,86 @@ window.PII = {
       "image": "images-part-2/product-types/ro-water-filters.jpg",
       "specs": ["Sediment and carbon filters","R.O. membranes and booster pumps","SMPS, UV parts and connectors"],
       "desc": "Sediment and carbon filters · R.O. membranes and booster pumps · SMPS, UV parts and connectors"
+    },
+    {
+      "name": "R.O. Water Purifier Motor",
+      "category": "R.O. Water Purifier Cartridges & Spares",
+      "brand": "Multi-Brand",
+      "image": "images-part-2/brand-products/ro-motor-pump.webp",
+      "specs": [
+        "RO motor"
+      ],
+      "desc": "RO motor"
+    },
+    {
+      "name": "R.O. Water Purifier Adapter",
+      "category": "R.O. Water Purifier Cartridges & Spares",
+      "brand": "Multi-Brand",
+      "image": "images-part-2/brand-products/ro-adapter-smps.jpg",
+      "specs": [
+        "RO adapter"
+      ],
+      "desc": "RO adapter"
+    },
+    {
+      "name": "R.O. Water Purifier Pipe",
+      "category": "R.O. Water Purifier Cartridges & Spares",
+      "brand": "Multi-Brand",
+      "image": "images-part-2/brand-products/ro-pipe.jpg",
+      "specs": [
+        "RO pipe"
+      ],
+      "desc": "RO pipe"
+    },
+    {
+      "name": "R.O. Water Purifier Filter",
+      "category": "R.O. Water Purifier Cartridges & Spares",
+      "brand": "Multi-Brand",
+      "image": "images-part-2/brand-products/ro-filter.jpg",
+      "specs": [
+        "RO filter"
+      ],
+      "desc": "RO filter"
+    },
+    {
+      "name": "R.O. Water Purifier Membrane",
+      "category": "R.O. Water Purifier Cartridges & Spares",
+      "brand": "Multi-Brand",
+      "image": "images-part-2/brand-products/ro-membrane.jpg",
+      "specs": [
+        "RO membrane"
+      ],
+      "desc": "RO membrane"
+    },
+    {
+      "name": "JPM LED Bulb",
+      "category": "Lighting",
+      "brand": "JPM",
+      "image": "images-part-2/brand-products/lighting-bulb.jpg",
+      "specs": [
+        "LED bulb"
+      ],
+      "desc": "LED bulb"
+    },
+    {
+      "name": "JPM LED Tubelight",
+      "category": "Lighting",
+      "brand": "JPM",
+      "image": "images-part-2/brand-products/lighting-tubelight.jpg",
+      "specs": [
+        "LED tubelight"
+      ],
+      "desc": "LED tubelight"
+    },
+    {
+      "name": "JPM COB Light",
+      "category": "Lighting",
+      "brand": "JPM",
+      "image": "images-part-2/brand-products/lighting-cob.jpg",
+      "specs": [
+        "COB light"
+      ],
+      "desc": "COB light"
     }
   ]
 };
