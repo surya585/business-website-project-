@@ -51,6 +51,10 @@ h1,h2,h3,.brand-copy strong,.button,.nav-inner a{font-family:"Iowan Old Style","
 }
 .notice::before{content:"";display:inline-block;width:7px;height:7px;margin:0 9px 1px 0;border-radius:50%;background:#ff4a2a;box-shadow:0 0 12px #f43b21}
 .notice a{color:var(--blue-strong);text-underline-offset:3px}
+.shop-status{display:inline-flex;align-items:center;gap:6px;margin-left:9px;padding:3px 8px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font-size:.74rem;font-weight:700;line-height:1.25;letter-spacing:0;white-space:nowrap;vertical-align:middle}
+.shop-status::before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:currentColor}
+.shop-status.is-open{border-color:var(--eco-soft);background:var(--eco-soft);color:var(--eco)}
+.shop-status.is-closed{background:var(--soft)}
 .site-header{
   position:sticky;top:10px;z-index:50;width:min(var(--content),calc(100% - 48px));margin:0 auto 16px;
   color:var(--ink);background:rgba(23,23,23,.91);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
@@ -515,4 +519,10 @@ html[data-theme="light"] .footer-bottom{border-color:var(--line)}
   .product-type-strip .product-type-arrow{
     position:static;grid-column:2;grid-row:2;align-self:center;justify-self:start;margin:0;transform:none
   }
+}
+@media(max-width:700px){
+  .footer-column a{display:block;min-height:44px;padding:9px 0;line-height:1.45;white-space:normal;overflow-wrap:anywhere}
+}
+@media(max-width:700px){
+  .shop-status{margin-left:7px;padding:3px 7px;font-size:.7rem}
 }
